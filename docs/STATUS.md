@@ -25,3 +25,9 @@ Labels mean exactly what they say. *Tested* means an automatic test covers it. *
 4. A test with real phones and a screen reader.
 5. Excel files in the workbench.
 6. Study 001 with correlated columns and larger samples.
+
+## Evidence for 0.1.0
+- Deployment run 52607335861: 132 unit and numerical tests, 54 browser tests in Chromium, Firefox and WebKit (core journeys in the last two), 57 of 57 live pages. All passed, none skipped.
+- Maintenance run 52608173282: references recomputed with Python and R, studies repeated, references looked up. Passed.
+- Lighthouse 13.9.1, phone settings, local build, 11 pages: performance 96 to 100, accessibility, best practices and SEO 100. Laboratory values, not measured on visitors.
+- Isolation: commits went to this repository only. Data AI Studio, SYNTAX and AsankhOrbit were read, not written. No DNS, CNAME, Netlify or key was touched.
