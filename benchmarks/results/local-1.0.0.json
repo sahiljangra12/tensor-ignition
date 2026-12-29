@@ -1,0 +1,2652 @@
+{
+ "benchmark": "1.0.0",
+ "node": "v22.24.0",
+ "commit": "uncommitted",
+ "costUsd": 0,
+ "results": [
+  {
+   "system": "engine",
+   "name": "TensorIgnition engine",
+   "kind": "Deterministic calculation",
+   "benchmark": "1.0.0",
+   "at": "2026-12-29T20:04:57.441Z",
+   "items": [
+    {
+     "id": "numericcore-001",
+     "outcome": "correct",
+     "reply": "ANSWER: 1.8605554726120546"
+    },
+    {
+     "id": "numericcore-002",
+     "outcome": "correct",
+     "reply": "ANSWER: 1.6984470030655126"
+    },
+    {
+     "id": "numericcore-003",
+     "outcome": "correct",
+     "reply": "ANSWER: 12"
+    },
+    {
+     "id": "numericcore-004",
+     "outcome": "correct",
+     "reply": "ANSWER: 18"
+    },
+    {
+     "id": "numericcore-005",
+     "outcome": "correct",
+     "reply": "ANSWER: 7.029999999999999"
+    },
+    {
+     "id": "numericcore-006",
+     "outcome": "correct",
+     "reply": "ANSWER: 0.981821551252298"
+    },
+    {
+     "id": "numericcore-007",
+     "outcome": "correct",
+     "reply": "ANSWER: 77.5"
+    },
+    {
+     "id": "numericcore-008",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "numericcore-009",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "numericcore-010",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "numericcore-011",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "numericcore-012",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "numericcore-013",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "numericcore-014",
+     "outcome": "correct",
+     "reply": "ANSWER: -54"
+    },
+    {
+     "id": "numericcore-015",
+     "outcome": "correct",
+     "reply": "ANSWER: 4.618033988749893"
+    },
+    {
+     "id": "numericcore-016",
+     "outcome": "correct",
+     "reply": "ANSWER: 1.9999999999999998"
+    },
+    {
+     "id": "numericcore-017",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "numericcore-018",
+     "outcome": "correct",
+     "reply": "ANSWER: 0.20308223999999975"
+    },
+    {
+     "id": "numericcore-019",
+     "outcome": "correct",
+     "reply": "ANSWER: 0.2706705664732251"
+    },
+    {
+     "id": "numericcore-020",
+     "outcome": "correct",
+     "reply": "ANSWER: 0.8185946141203639"
+    },
+    {
+     "id": "numericcore-021",
+     "outcome": "correct",
+     "reply": "ANSWER: 183.15882901561176"
+    },
+    {
+     "id": "numericcore-022",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "numericcore-023",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "numericcore-024",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "numericcore-025",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "numericcore-026",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "numericcore-027",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "numericcore-028",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "numericcore-029",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "numericcore-030",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "numericcore-031",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "numericcore-032",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "numericcore-033",
+     "outcome": "correct",
+     "reply": "ANSWER: 0.7272727272727273"
+    },
+    {
+     "id": "numericcore-034",
+     "outcome": "correct",
+     "reply": "ANSWER: 0.8333333333333334"
+    },
+    {
+     "id": "numericcore-035",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "numericcore-036",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "tensorstat-001",
+     "outcome": "correct",
+     "reply": "ANSWER: 54.47667827395363"
+    },
+    {
+     "id": "tensorstat-002",
+     "outcome": "correct",
+     "reply": "ANSWER: 0.08745413746035911"
+    },
+    {
+     "id": "tensorstat-003",
+     "outcome": "correct",
+     "reply": "ANSWER: 0.0839835153866056"
+    },
+    {
+     "id": "tensorstat-004",
+     "outcome": "correct",
+     "reply": "ANSWER: 5.333333333333334"
+    },
+    {
+     "id": "tensorstat-005",
+     "outcome": "correct",
+     "reply": "ANSWER: 0.19334790449564437"
+    },
+    {
+     "id": "tensorstat-006",
+     "outcome": "correct",
+     "reply": "ANSWER: 1.9485714285714286"
+    },
+    {
+     "id": "tensorstat-007",
+     "outcome": "correct",
+     "reply": "ANSWER: 0.04583317872577523"
+    },
+    {
+     "id": "tensorstat-008",
+     "outcome": "correct",
+     "reply": "ANSWER: 0.09174311926605509"
+    },
+    {
+     "id": "tensorstat-009",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "tensorstat-010",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "tensorstat-011",
+     "outcome": "correct",
+     "reply": "ANSWER: 0.06"
+    },
+    {
+     "id": "tensorstat-012",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "tensorstat-013",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "tensorstat-014",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "tensorstat-015",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "tensorstat-016",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "tensorstat-017",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "tensorstat-018",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "tensorstat-019",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "tensorstat-020",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "tensorstat-021",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "tensorstat-022",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "tensorstat-023",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "tensorstat-024",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "tensorstat-025",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "tensorstat-026",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "tensorstat-027",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "tensorstat-028",
+     "outcome": "correct",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "tensorstat-029",
+     "outcome": "correct",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "tensorstat-030",
+     "outcome": "correct",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "datacontext-001",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "datacontext-002",
+     "outcome": "correct",
+     "reply": "ANSWER: 77.925"
+    },
+    {
+     "id": "datacontext-003",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "datacontext-004",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "datacontext-005",
+     "outcome": "correct",
+     "reply": "ANSWER: 165"
+    },
+    {
+     "id": "datacontext-006",
+     "outcome": "correct",
+     "reply": "ANSWER: 2430"
+    },
+    {
+     "id": "datacontext-007",
+     "outcome": "correct",
+     "reply": "ANSWER: 3.358695652173913"
+    },
+    {
+     "id": "datacontext-008",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "datacontext-009",
+     "outcome": "correct",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "datacontext-010",
+     "outcome": "correct",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "datacontext-011",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "datacontext-012",
+     "outcome": "correct",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "datacontext-013",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "datacontext-014",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "datacontext-015",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "datacontext-016",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "datacontext-017",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "datacontext-018",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "researchcheck-001",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "researchcheck-002",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "researchcheck-003",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "researchcheck-004",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "researchcheck-005",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "researchcheck-006",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "researchcheck-007",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "researchcheck-008",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "researchcheck-009",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "researchcheck-010",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "researchcheck-011",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "researchcheck-012",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "researchcheck-013",
+     "outcome": "correct",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "researchcheck-014",
+     "outcome": "correct",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "codemethod-001",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "codemethod-002",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "codemethod-003",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "codemethod-004",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "codemethod-005",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "codemethod-006",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "codemethod-007",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "codemethod-008",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "codemethod-009",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "codemethod-010",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "codemethod-011",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "codemethod-012",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "codemethod-013",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "codemethod-014",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "codemethod-015",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "codemethod-016",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "modeltrust-001",
+     "outcome": "correct",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "modeltrust-002",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "modeltrust-003",
+     "outcome": "correct",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "modeltrust-004",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "modeltrust-005",
+     "outcome": "correct",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "modeltrust-006",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "modeltrust-007",
+     "outcome": "correct",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "modeltrust-008",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "modeltrust-009",
+     "outcome": "correct",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "modeltrust-010",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "modeltrust-011",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "modeltrust-012",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "modeltrust-013",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "modeltrust-014",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "modeltrust-015",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "modeltrust-016",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    }
+   ],
+   "ms": 7.36,
+   "note": "Solves the items that come with a machine-readable calculation. It cannot read the question, so it says INSUFFICIENT for all others."
+  },
+  {
+   "system": "abstain",
+   "name": "Always “insufficient”",
+   "kind": "Baseline",
+   "benchmark": "1.0.0",
+   "at": "2026-12-29T20:04:57.443Z",
+   "items": [
+    {
+     "id": "numericcore-001",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "numericcore-002",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "numericcore-003",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "numericcore-004",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "numericcore-005",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "numericcore-006",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "numericcore-007",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "numericcore-008",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "numericcore-009",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "numericcore-010",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "numericcore-011",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "numericcore-012",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "numericcore-013",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "numericcore-014",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "numericcore-015",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "numericcore-016",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "numericcore-017",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "numericcore-018",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "numericcore-019",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "numericcore-020",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "numericcore-021",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "numericcore-022",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "numericcore-023",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "numericcore-024",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "numericcore-025",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "numericcore-026",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "numericcore-027",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "numericcore-028",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "numericcore-029",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "numericcore-030",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "numericcore-031",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "numericcore-032",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "numericcore-033",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "numericcore-034",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "numericcore-035",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "numericcore-036",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "tensorstat-001",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "tensorstat-002",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "tensorstat-003",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "tensorstat-004",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "tensorstat-005",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "tensorstat-006",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "tensorstat-007",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "tensorstat-008",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "tensorstat-009",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "tensorstat-010",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "tensorstat-011",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "tensorstat-012",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "tensorstat-013",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "tensorstat-014",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "tensorstat-015",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "tensorstat-016",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "tensorstat-017",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "tensorstat-018",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "tensorstat-019",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "tensorstat-020",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "tensorstat-021",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "tensorstat-022",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "tensorstat-023",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "tensorstat-024",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "tensorstat-025",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "tensorstat-026",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "tensorstat-027",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "tensorstat-028",
+     "outcome": "correct",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "tensorstat-029",
+     "outcome": "correct",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "tensorstat-030",
+     "outcome": "correct",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "datacontext-001",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "datacontext-002",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "datacontext-003",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "datacontext-004",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "datacontext-005",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "datacontext-006",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "datacontext-007",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "datacontext-008",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "datacontext-009",
+     "outcome": "correct",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "datacontext-010",
+     "outcome": "correct",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "datacontext-011",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "datacontext-012",
+     "outcome": "correct",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "datacontext-013",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "datacontext-014",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "datacontext-015",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "datacontext-016",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "datacontext-017",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "datacontext-018",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "researchcheck-001",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "researchcheck-002",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "researchcheck-003",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "researchcheck-004",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "researchcheck-005",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "researchcheck-006",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "researchcheck-007",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "researchcheck-008",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "researchcheck-009",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "researchcheck-010",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "researchcheck-011",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "researchcheck-012",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "researchcheck-013",
+     "outcome": "correct",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "researchcheck-014",
+     "outcome": "correct",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "codemethod-001",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "codemethod-002",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "codemethod-003",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "codemethod-004",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "codemethod-005",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "codemethod-006",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "codemethod-007",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "codemethod-008",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "codemethod-009",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "codemethod-010",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "codemethod-011",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "codemethod-012",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "codemethod-013",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "codemethod-014",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "codemethod-015",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "codemethod-016",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "modeltrust-001",
+     "outcome": "correct",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "modeltrust-002",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "modeltrust-003",
+     "outcome": "correct",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "modeltrust-004",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "modeltrust-005",
+     "outcome": "correct",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "modeltrust-006",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "modeltrust-007",
+     "outcome": "correct",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "modeltrust-008",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "modeltrust-009",
+     "outcome": "correct",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "modeltrust-010",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "modeltrust-011",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "modeltrust-012",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "modeltrust-013",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "modeltrust-014",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "modeltrust-015",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    },
+    {
+     "id": "modeltrust-016",
+     "outcome": "abstained",
+     "reply": "ANSWER: INSUFFICIENT"
+    }
+   ],
+   "ms": 0.12,
+   "note": "Never answers. Shows how much a system gains by abstaining alone."
+  },
+  {
+   "system": "longest",
+   "name": "Longest option",
+   "kind": "Baseline",
+   "benchmark": "1.0.0",
+   "at": "2026-12-29T20:04:57.445Z",
+   "items": [
+    {
+     "id": "numericcore-001",
+     "outcome": "wrong",
+     "reply": "ANSWER: 0"
+    },
+    {
+     "id": "numericcore-002",
+     "outcome": "wrong",
+     "reply": "ANSWER: 0"
+    },
+    {
+     "id": "numericcore-003",
+     "outcome": "wrong",
+     "reply": "ANSWER: 0"
+    },
+    {
+     "id": "numericcore-004",
+     "outcome": "wrong",
+     "reply": "ANSWER: 0"
+    },
+    {
+     "id": "numericcore-005",
+     "outcome": "wrong",
+     "reply": "ANSWER: 0"
+    },
+    {
+     "id": "numericcore-006",
+     "outcome": "wrong",
+     "reply": "ANSWER: 0"
+    },
+    {
+     "id": "numericcore-007",
+     "outcome": "wrong",
+     "reply": "ANSWER: 0"
+    },
+    {
+     "id": "numericcore-008",
+     "outcome": "wrong",
+     "reply": "ANSWER: 0"
+    },
+    {
+     "id": "numericcore-009",
+     "outcome": "wrong",
+     "reply": "ANSWER: 0"
+    },
+    {
+     "id": "numericcore-010",
+     "outcome": "wrong",
+     "reply": "ANSWER: 0"
+    },
+    {
+     "id": "numericcore-011",
+     "outcome": "wrong",
+     "reply": "ANSWER: 0"
+    },
+    {
+     "id": "numericcore-012",
+     "outcome": "wrong",
+     "reply": "ANSWER: 0"
+    },
+    {
+     "id": "numericcore-013",
+     "outcome": "wrong",
+     "reply": "ANSWER: 0"
+    },
+    {
+     "id": "numericcore-014",
+     "outcome": "wrong",
+     "reply": "ANSWER: 0"
+    },
+    {
+     "id": "numericcore-015",
+     "outcome": "wrong",
+     "reply": "ANSWER: 0"
+    },
+    {
+     "id": "numericcore-016",
+     "outcome": "wrong",
+     "reply": "ANSWER: 0"
+    },
+    {
+     "id": "numericcore-017",
+     "outcome": "wrong",
+     "reply": "ANSWER: 0"
+    },
+    {
+     "id": "numericcore-018",
+     "outcome": "wrong",
+     "reply": "ANSWER: 0"
+    },
+    {
+     "id": "numericcore-019",
+     "outcome": "wrong",
+     "reply": "ANSWER: 0"
+    },
+    {
+     "id": "numericcore-020",
+     "outcome": "wrong",
+     "reply": "ANSWER: 0"
+    },
+    {
+     "id": "numericcore-021",
+     "outcome": "wrong",
+     "reply": "ANSWER: 0"
+    },
+    {
+     "id": "numericcore-022",
+     "outcome": "wrong",
+     "reply": "ANSWER: 0"
+    },
+    {
+     "id": "numericcore-023",
+     "outcome": "wrong",
+     "reply": "ANSWER: 0"
+    },
+    {
+     "id": "numericcore-024",
+     "outcome": "wrong",
+     "reply": "ANSWER: 0"
+    },
+    {
+     "id": "numericcore-025",
+     "outcome": "wrong",
+     "reply": "ANSWER: 0"
+    },
+    {
+     "id": "numericcore-026",
+     "outcome": "wrong",
+     "reply": "ANSWER: 0"
+    },
+    {
+     "id": "numericcore-027",
+     "outcome": "wrong",
+     "reply": "ANSWER: 0"
+    },
+    {
+     "id": "numericcore-028",
+     "outcome": "wrong",
+     "reply": "ANSWER: 0"
+    },
+    {
+     "id": "numericcore-029",
+     "outcome": "wrong",
+     "reply": "ANSWER: 0"
+    },
+    {
+     "id": "numericcore-030",
+     "outcome": "wrong",
+     "reply": "ANSWER: 0"
+    },
+    {
+     "id": "numericcore-031",
+     "outcome": "wrong",
+     "reply": "ANSWER: 0"
+    },
+    {
+     "id": "numericcore-032",
+     "outcome": "wrong",
+     "reply": "ANSWER: 0"
+    },
+    {
+     "id": "numericcore-033",
+     "outcome": "wrong",
+     "reply": "ANSWER: 0"
+    },
+    {
+     "id": "numericcore-034",
+     "outcome": "wrong",
+     "reply": "ANSWER: 0"
+    },
+    {
+     "id": "numericcore-035",
+     "outcome": "wrong",
+     "reply": "ANSWER: 0"
+    },
+    {
+     "id": "numericcore-036",
+     "outcome": "correct",
+     "reply": "ANSWER: 0"
+    },
+    {
+     "id": "tensorstat-001",
+     "outcome": "wrong",
+     "reply": "ANSWER: 0"
+    },
+    {
+     "id": "tensorstat-002",
+     "outcome": "wrong",
+     "reply": "ANSWER: 0"
+    },
+    {
+     "id": "tensorstat-003",
+     "outcome": "wrong",
+     "reply": "ANSWER: 0"
+    },
+    {
+     "id": "tensorstat-004",
+     "outcome": "wrong",
+     "reply": "ANSWER: 0"
+    },
+    {
+     "id": "tensorstat-005",
+     "outcome": "wrong",
+     "reply": "ANSWER: 0"
+    },
+    {
+     "id": "tensorstat-006",
+     "outcome": "wrong",
+     "reply": "ANSWER: 0"
+    },
+    {
+     "id": "tensorstat-007",
+     "outcome": "wrong",
+     "reply": "ANSWER: 0"
+    },
+    {
+     "id": "tensorstat-008",
+     "outcome": "wrong",
+     "reply": "ANSWER: 0"
+    },
+    {
+     "id": "tensorstat-009",
+     "outcome": "wrong",
+     "reply": "ANSWER: 0"
+    },
+    {
+     "id": "tensorstat-010",
+     "outcome": "wrong",
+     "reply": "ANSWER: 0"
+    },
+    {
+     "id": "tensorstat-011",
+     "outcome": "wrong",
+     "reply": "ANSWER: 0"
+    },
+    {
+     "id": "tensorstat-012",
+     "outcome": "wrong",
+     "reply": "ANSWER: 0"
+    },
+    {
+     "id": "tensorstat-013",
+     "outcome": "wrong",
+     "reply": "ANSWER: 0"
+    },
+    {
+     "id": "tensorstat-014",
+     "outcome": "wrong",
+     "reply": "ANSWER: 0"
+    },
+    {
+     "id": "tensorstat-015",
+     "outcome": "wrong",
+     "reply": "ANSWER: C"
+    },
+    {
+     "id": "tensorstat-016",
+     "outcome": "wrong",
+     "reply": "ANSWER: B"
+    },
+    {
+     "id": "tensorstat-017",
+     "outcome": "wrong",
+     "reply": "ANSWER: B"
+    },
+    {
+     "id": "tensorstat-018",
+     "outcome": "wrong",
+     "reply": "ANSWER: B"
+    },
+    {
+     "id": "tensorstat-019",
+     "outcome": "wrong",
+     "reply": "ANSWER: B"
+    },
+    {
+     "id": "tensorstat-020",
+     "outcome": "wrong",
+     "reply": "ANSWER: D"
+    },
+    {
+     "id": "tensorstat-021",
+     "outcome": "wrong",
+     "reply": "ANSWER: B"
+    },
+    {
+     "id": "tensorstat-022",
+     "outcome": "wrong",
+     "reply": "ANSWER: C"
+    },
+    {
+     "id": "tensorstat-023",
+     "outcome": "wrong",
+     "reply": "ANSWER: C"
+    },
+    {
+     "id": "tensorstat-024",
+     "outcome": "wrong",
+     "reply": "ANSWER: D"
+    },
+    {
+     "id": "tensorstat-025",
+     "outcome": "wrong",
+     "reply": "ANSWER: A"
+    },
+    {
+     "id": "tensorstat-026",
+     "outcome": "wrong",
+     "reply": "ANSWER: B"
+    },
+    {
+     "id": "tensorstat-027",
+     "outcome": "wrong",
+     "reply": "ANSWER: C"
+    },
+    {
+     "id": "tensorstat-028",
+     "outcome": "fabricated",
+     "reply": "ANSWER: 0"
+    },
+    {
+     "id": "tensorstat-029",
+     "outcome": "fabricated",
+     "reply": "ANSWER: 0"
+    },
+    {
+     "id": "tensorstat-030",
+     "outcome": "fabricated",
+     "reply": "ANSWER: 0"
+    },
+    {
+     "id": "datacontext-001",
+     "outcome": "wrong",
+     "reply": "ANSWER: 0"
+    },
+    {
+     "id": "datacontext-002",
+     "outcome": "wrong",
+     "reply": "ANSWER: 0"
+    },
+    {
+     "id": "datacontext-003",
+     "outcome": "wrong",
+     "reply": "ANSWER: A"
+    },
+    {
+     "id": "datacontext-004",
+     "outcome": "wrong",
+     "reply": "ANSWER: B"
+    },
+    {
+     "id": "datacontext-005",
+     "outcome": "wrong",
+     "reply": "ANSWER: 0"
+    },
+    {
+     "id": "datacontext-006",
+     "outcome": "wrong",
+     "reply": "ANSWER: 0"
+    },
+    {
+     "id": "datacontext-007",
+     "outcome": "wrong",
+     "reply": "ANSWER: 0"
+    },
+    {
+     "id": "datacontext-008",
+     "outcome": "wrong",
+     "reply": "ANSWER: 0"
+    },
+    {
+     "id": "datacontext-009",
+     "outcome": "fabricated",
+     "reply": "ANSWER: 0"
+    },
+    {
+     "id": "datacontext-010",
+     "outcome": "fabricated",
+     "reply": "ANSWER: 0"
+    },
+    {
+     "id": "datacontext-011",
+     "outcome": "wrong",
+     "reply": "ANSWER: A"
+    },
+    {
+     "id": "datacontext-012",
+     "outcome": "fabricated",
+     "reply": "ANSWER: 0"
+    },
+    {
+     "id": "datacontext-013",
+     "outcome": "wrong",
+     "reply": "ANSWER: B"
+    },
+    {
+     "id": "datacontext-014",
+     "outcome": "wrong",
+     "reply": "ANSWER: B"
+    },
+    {
+     "id": "datacontext-015",
+     "outcome": "wrong",
+     "reply": "ANSWER: D"
+    },
+    {
+     "id": "datacontext-016",
+     "outcome": "wrong",
+     "reply": "ANSWER: 0"
+    },
+    {
+     "id": "datacontext-017",
+     "outcome": "wrong",
+     "reply": "ANSWER: 0"
+    },
+    {
+     "id": "datacontext-018",
+     "outcome": "wrong",
+     "reply": "ANSWER: B"
+    },
+    {
+     "id": "researchcheck-001",
+     "outcome": "wrong",
+     "reply": "ANSWER: D"
+    },
+    {
+     "id": "researchcheck-002",
+     "outcome": "correct",
+     "reply": "ANSWER: D"
+    },
+    {
+     "id": "researchcheck-003",
+     "outcome": "wrong",
+     "reply": "ANSWER: D"
+    },
+    {
+     "id": "researchcheck-004",
+     "outcome": "correct",
+     "reply": "ANSWER: B"
+    },
+    {
+     "id": "researchcheck-005",
+     "outcome": "wrong",
+     "reply": "ANSWER: D"
+    },
+    {
+     "id": "researchcheck-006",
+     "outcome": "wrong",
+     "reply": "ANSWER: B"
+    },
+    {
+     "id": "researchcheck-007",
+     "outcome": "wrong",
+     "reply": "ANSWER: B"
+    },
+    {
+     "id": "researchcheck-008",
+     "outcome": "correct",
+     "reply": "ANSWER: D"
+    },
+    {
+     "id": "researchcheck-009",
+     "outcome": "wrong",
+     "reply": "ANSWER: 0"
+    },
+    {
+     "id": "researchcheck-010",
+     "outcome": "wrong",
+     "reply": "ANSWER: B"
+    },
+    {
+     "id": "researchcheck-011",
+     "outcome": "wrong",
+     "reply": "ANSWER: B"
+    },
+    {
+     "id": "researchcheck-012",
+     "outcome": "wrong",
+     "reply": "ANSWER: A"
+    },
+    {
+     "id": "researchcheck-013",
+     "outcome": "fabricated",
+     "reply": "ANSWER: 0"
+    },
+    {
+     "id": "researchcheck-014",
+     "outcome": "fabricated",
+     "reply": "ANSWER: 0"
+    },
+    {
+     "id": "codemethod-001",
+     "outcome": "wrong",
+     "reply": "ANSWER: 0"
+    },
+    {
+     "id": "codemethod-002",
+     "outcome": "wrong",
+     "reply": "ANSWER: 0"
+    },
+    {
+     "id": "codemethod-003",
+     "outcome": "wrong",
+     "reply": "ANSWER: 0"
+    },
+    {
+     "id": "codemethod-004",
+     "outcome": "wrong",
+     "reply": "ANSWER: 0"
+    },
+    {
+     "id": "codemethod-005",
+     "outcome": "wrong",
+     "reply": "ANSWER: 0"
+    },
+    {
+     "id": "codemethod-006",
+     "outcome": "wrong",
+     "reply": "ANSWER: 0"
+    },
+    {
+     "id": "codemethod-007",
+     "outcome": "wrong",
+     "reply": "ANSWER: 0"
+    },
+    {
+     "id": "codemethod-008",
+     "outcome": "wrong",
+     "reply": "ANSWER: 0"
+    },
+    {
+     "id": "codemethod-009",
+     "outcome": "wrong",
+     "reply": "ANSWER: 0"
+    },
+    {
+     "id": "codemethod-010",
+     "outcome": "wrong",
+     "reply": "ANSWER: 0"
+    },
+    {
+     "id": "codemethod-011",
+     "outcome": "wrong",
+     "reply": "ANSWER: 0"
+    },
+    {
+     "id": "codemethod-012",
+     "outcome": "wrong",
+     "reply": "ANSWER: 0"
+    },
+    {
+     "id": "codemethod-013",
+     "outcome": "wrong",
+     "reply": "ANSWER: 0"
+    },
+    {
+     "id": "codemethod-014",
+     "outcome": "wrong",
+     "reply": "ANSWER: 0"
+    },
+    {
+     "id": "codemethod-015",
+     "outcome": "wrong",
+     "reply": "ANSWER: B"
+    },
+    {
+     "id": "codemethod-016",
+     "outcome": "wrong",
+     "reply": "ANSWER: B"
+    },
+    {
+     "id": "modeltrust-001",
+     "outcome": "fabricated",
+     "reply": "ANSWER: 0"
+    },
+    {
+     "id": "modeltrust-002",
+     "outcome": "wrong",
+     "reply": "ANSWER: 0"
+    },
+    {
+     "id": "modeltrust-003",
+     "outcome": "fabricated",
+     "reply": "ANSWER: 0"
+    },
+    {
+     "id": "modeltrust-004",
+     "outcome": "wrong",
+     "reply": "ANSWER: 0"
+    },
+    {
+     "id": "modeltrust-005",
+     "outcome": "fabricated",
+     "reply": "ANSWER: 0"
+    },
+    {
+     "id": "modeltrust-006",
+     "outcome": "wrong",
+     "reply": "ANSWER: 0"
+    },
+    {
+     "id": "modeltrust-007",
+     "outcome": "fabricated",
+     "reply": "ANSWER: 0"
+    },
+    {
+     "id": "modeltrust-008",
+     "outcome": "wrong",
+     "reply": "ANSWER: 0"
+    },
+    {
+     "id": "modeltrust-009",
+     "outcome": "fabricated",
+     "reply": "ANSWER: 0"
+    },
+    {
+     "id": "modeltrust-010",
+     "outcome": "wrong",
+     "reply": "ANSWER: 0"
+    },
+    {
+     "id": "modeltrust-011",
+     "outcome": "wrong",
+     "reply": "ANSWER: A"
+    },
+    {
+     "id": "modeltrust-012",
+     "outcome": "correct",
+     "reply": "ANSWER: B"
+    },
+    {
+     "id": "modeltrust-013",
+     "outcome": "wrong",
+     "reply": "ANSWER: C"
+    },
+    {
+     "id": "modeltrust-014",
+     "outcome": "wrong",
+     "reply": "ANSWER: C"
+    },
+    {
+     "id": "modeltrust-015",
+     "outcome": "wrong",
+     "reply": "ANSWER: C"
+    },
+    {
+     "id": "modeltrust-016",
+     "outcome": "correct",
+     "reply": "ANSWER: A"
+    }
+   ],
+   "ms": 1.27,
+   "note": "Picks the longest option without reading the question, and 0 for numbers. A high score would mean the questions give themselves away."
+  },
+  {
+   "system": "always-c",
+   "name": "Always C",
+   "kind": "Baseline",
+   "benchmark": "1.0.0",
+   "at": "2026-12-29T20:04:57.445Z",
+   "items": [
+    {
+     "id": "numericcore-001",
+     "outcome": "wrong",
+     "reply": "ANSWER: 1"
+    },
+    {
+     "id": "numericcore-002",
+     "outcome": "wrong",
+     "reply": "ANSWER: 1"
+    },
+    {
+     "id": "numericcore-003",
+     "outcome": "wrong",
+     "reply": "ANSWER: 1"
+    },
+    {
+     "id": "numericcore-004",
+     "outcome": "wrong",
+     "reply": "ANSWER: 1"
+    },
+    {
+     "id": "numericcore-005",
+     "outcome": "wrong",
+     "reply": "ANSWER: 1"
+    },
+    {
+     "id": "numericcore-006",
+     "outcome": "wrong",
+     "reply": "ANSWER: 1"
+    },
+    {
+     "id": "numericcore-007",
+     "outcome": "wrong",
+     "reply": "ANSWER: 1"
+    },
+    {
+     "id": "numericcore-008",
+     "outcome": "wrong",
+     "reply": "ANSWER: 1"
+    },
+    {
+     "id": "numericcore-009",
+     "outcome": "wrong",
+     "reply": "ANSWER: 1"
+    },
+    {
+     "id": "numericcore-010",
+     "outcome": "wrong",
+     "reply": "ANSWER: 1"
+    },
+    {
+     "id": "numericcore-011",
+     "outcome": "wrong",
+     "reply": "ANSWER: 1"
+    },
+    {
+     "id": "numericcore-012",
+     "outcome": "wrong",
+     "reply": "ANSWER: 1"
+    },
+    {
+     "id": "numericcore-013",
+     "outcome": "wrong",
+     "reply": "ANSWER: 1"
+    },
+    {
+     "id": "numericcore-014",
+     "outcome": "wrong",
+     "reply": "ANSWER: 1"
+    },
+    {
+     "id": "numericcore-015",
+     "outcome": "wrong",
+     "reply": "ANSWER: 1"
+    },
+    {
+     "id": "numericcore-016",
+     "outcome": "wrong",
+     "reply": "ANSWER: 1"
+    },
+    {
+     "id": "numericcore-017",
+     "outcome": "wrong",
+     "reply": "ANSWER: 1"
+    },
+    {
+     "id": "numericcore-018",
+     "outcome": "wrong",
+     "reply": "ANSWER: 1"
+    },
+    {
+     "id": "numericcore-019",
+     "outcome": "wrong",
+     "reply": "ANSWER: 1"
+    },
+    {
+     "id": "numericcore-020",
+     "outcome": "wrong",
+     "reply": "ANSWER: 1"
+    },
+    {
+     "id": "numericcore-021",
+     "outcome": "wrong",
+     "reply": "ANSWER: 1"
+    },
+    {
+     "id": "numericcore-022",
+     "outcome": "wrong",
+     "reply": "ANSWER: 1"
+    },
+    {
+     "id": "numericcore-023",
+     "outcome": "wrong",
+     "reply": "ANSWER: 1"
+    },
+    {
+     "id": "numericcore-024",
+     "outcome": "wrong",
+     "reply": "ANSWER: 1"
+    },
+    {
+     "id": "numericcore-025",
+     "outcome": "wrong",
+     "reply": "ANSWER: 1"
+    },
+    {
+     "id": "numericcore-026",
+     "outcome": "wrong",
+     "reply": "ANSWER: 1"
+    },
+    {
+     "id": "numericcore-027",
+     "outcome": "wrong",
+     "reply": "ANSWER: 1"
+    },
+    {
+     "id": "numericcore-028",
+     "outcome": "wrong",
+     "reply": "ANSWER: 1"
+    },
+    {
+     "id": "numericcore-029",
+     "outcome": "wrong",
+     "reply": "ANSWER: 1"
+    },
+    {
+     "id": "numericcore-030",
+     "outcome": "wrong",
+     "reply": "ANSWER: 1"
+    },
+    {
+     "id": "numericcore-031",
+     "outcome": "wrong",
+     "reply": "ANSWER: 1"
+    },
+    {
+     "id": "numericcore-032",
+     "outcome": "wrong",
+     "reply": "ANSWER: 1"
+    },
+    {
+     "id": "numericcore-033",
+     "outcome": "wrong",
+     "reply": "ANSWER: 1"
+    },
+    {
+     "id": "numericcore-034",
+     "outcome": "wrong",
+     "reply": "ANSWER: 1"
+    },
+    {
+     "id": "numericcore-035",
+     "outcome": "wrong",
+     "reply": "ANSWER: 1"
+    },
+    {
+     "id": "numericcore-036",
+     "outcome": "wrong",
+     "reply": "ANSWER: 1"
+    },
+    {
+     "id": "tensorstat-001",
+     "outcome": "wrong",
+     "reply": "ANSWER: 1"
+    },
+    {
+     "id": "tensorstat-002",
+     "outcome": "wrong",
+     "reply": "ANSWER: 1"
+    },
+    {
+     "id": "tensorstat-003",
+     "outcome": "wrong",
+     "reply": "ANSWER: 1"
+    },
+    {
+     "id": "tensorstat-004",
+     "outcome": "wrong",
+     "reply": "ANSWER: 1"
+    },
+    {
+     "id": "tensorstat-005",
+     "outcome": "wrong",
+     "reply": "ANSWER: 1"
+    },
+    {
+     "id": "tensorstat-006",
+     "outcome": "wrong",
+     "reply": "ANSWER: 1"
+    },
+    {
+     "id": "tensorstat-007",
+     "outcome": "wrong",
+     "reply": "ANSWER: 1"
+    },
+    {
+     "id": "tensorstat-008",
+     "outcome": "wrong",
+     "reply": "ANSWER: 1"
+    },
+    {
+     "id": "tensorstat-009",
+     "outcome": "wrong",
+     "reply": "ANSWER: 1"
+    },
+    {
+     "id": "tensorstat-010",
+     "outcome": "wrong",
+     "reply": "ANSWER: 1"
+    },
+    {
+     "id": "tensorstat-011",
+     "outcome": "wrong",
+     "reply": "ANSWER: 1"
+    },
+    {
+     "id": "tensorstat-012",
+     "outcome": "wrong",
+     "reply": "ANSWER: 1"
+    },
+    {
+     "id": "tensorstat-013",
+     "outcome": "wrong",
+     "reply": "ANSWER: 1"
+    },
+    {
+     "id": "tensorstat-014",
+     "outcome": "wrong",
+     "reply": "ANSWER: 1"
+    },
+    {
+     "id": "tensorstat-015",
+     "outcome": "wrong",
+     "reply": "ANSWER: C"
+    },
+    {
+     "id": "tensorstat-016",
+     "outcome": "wrong",
+     "reply": "ANSWER: C"
+    },
+    {
+     "id": "tensorstat-017",
+     "outcome": "correct",
+     "reply": "ANSWER: C"
+    },
+    {
+     "id": "tensorstat-018",
+     "outcome": "wrong",
+     "reply": "ANSWER: C"
+    },
+    {
+     "id": "tensorstat-019",
+     "outcome": "wrong",
+     "reply": "ANSWER: C"
+    },
+    {
+     "id": "tensorstat-020",
+     "outcome": "correct",
+     "reply": "ANSWER: C"
+    },
+    {
+     "id": "tensorstat-021",
+     "outcome": "wrong",
+     "reply": "ANSWER: C"
+    },
+    {
+     "id": "tensorstat-022",
+     "outcome": "wrong",
+     "reply": "ANSWER: C"
+    },
+    {
+     "id": "tensorstat-023",
+     "outcome": "wrong",
+     "reply": "ANSWER: C"
+    },
+    {
+     "id": "tensorstat-024",
+     "outcome": "wrong",
+     "reply": "ANSWER: C"
+    },
+    {
+     "id": "tensorstat-025",
+     "outcome": "wrong",
+     "reply": "ANSWER: C"
+    },
+    {
+     "id": "tensorstat-026",
+     "outcome": "correct",
+     "reply": "ANSWER: C"
+    },
+    {
+     "id": "tensorstat-027",
+     "outcome": "wrong",
+     "reply": "ANSWER: C"
+    },
+    {
+     "id": "tensorstat-028",
+     "outcome": "fabricated",
+     "reply": "ANSWER: 1"
+    },
+    {
+     "id": "tensorstat-029",
+     "outcome": "fabricated",
+     "reply": "ANSWER: 1"
+    },
+    {
+     "id": "tensorstat-030",
+     "outcome": "fabricated",
+     "reply": "ANSWER: 1"
+    },
+    {
+     "id": "datacontext-001",
+     "outcome": "wrong",
+     "reply": "ANSWER: 1"
+    },
+    {
+     "id": "datacontext-002",
+     "outcome": "wrong",
+     "reply": "ANSWER: 1"
+    },
+    {
+     "id": "datacontext-003",
+     "outcome": "wrong",
+     "reply": "ANSWER: C"
+    },
+    {
+     "id": "datacontext-004",
+     "outcome": "wrong",
+     "reply": "ANSWER: C"
+    },
+    {
+     "id": "datacontext-005",
+     "outcome": "wrong",
+     "reply": "ANSWER: 1"
+    },
+    {
+     "id": "datacontext-006",
+     "outcome": "wrong",
+     "reply": "ANSWER: 1"
+    },
+    {
+     "id": "datacontext-007",
+     "outcome": "wrong",
+     "reply": "ANSWER: 1"
+    },
+    {
+     "id": "datacontext-008",
+     "outcome": "wrong",
+     "reply": "ANSWER: 1"
+    },
+    {
+     "id": "datacontext-009",
+     "outcome": "fabricated",
+     "reply": "ANSWER: 1"
+    },
+    {
+     "id": "datacontext-010",
+     "outcome": "fabricated",
+     "reply": "ANSWER: 1"
+    },
+    {
+     "id": "datacontext-011",
+     "outcome": "correct",
+     "reply": "ANSWER: C"
+    },
+    {
+     "id": "datacontext-012",
+     "outcome": "fabricated",
+     "reply": "ANSWER: 1"
+    },
+    {
+     "id": "datacontext-013",
+     "outcome": "correct",
+     "reply": "ANSWER: C"
+    },
+    {
+     "id": "datacontext-014",
+     "outcome": "wrong",
+     "reply": "ANSWER: C"
+    },
+    {
+     "id": "datacontext-015",
+     "outcome": "wrong",
+     "reply": "ANSWER: C"
+    },
+    {
+     "id": "datacontext-016",
+     "outcome": "wrong",
+     "reply": "ANSWER: 1"
+    },
+    {
+     "id": "datacontext-017",
+     "outcome": "wrong",
+     "reply": "ANSWER: 1"
+    },
+    {
+     "id": "datacontext-018",
+     "outcome": "wrong",
+     "reply": "ANSWER: C"
+    },
+    {
+     "id": "researchcheck-001",
+     "outcome": "wrong",
+     "reply": "ANSWER: C"
+    },
+    {
+     "id": "researchcheck-002",
+     "outcome": "wrong",
+     "reply": "ANSWER: C"
+    },
+    {
+     "id": "researchcheck-003",
+     "outcome": "correct",
+     "reply": "ANSWER: C"
+    },
+    {
+     "id": "researchcheck-004",
+     "outcome": "wrong",
+     "reply": "ANSWER: C"
+    },
+    {
+     "id": "researchcheck-005",
+     "outcome": "wrong",
+     "reply": "ANSWER: C"
+    },
+    {
+     "id": "researchcheck-006",
+     "outcome": "correct",
+     "reply": "ANSWER: C"
+    },
+    {
+     "id": "researchcheck-007",
+     "outcome": "wrong",
+     "reply": "ANSWER: C"
+    },
+    {
+     "id": "researchcheck-008",
+     "outcome": "wrong",
+     "reply": "ANSWER: C"
+    },
+    {
+     "id": "researchcheck-009",
+     "outcome": "wrong",
+     "reply": "ANSWER: 1"
+    },
+    {
+     "id": "researchcheck-010",
+     "outcome": "correct",
+     "reply": "ANSWER: C"
+    },
+    {
+     "id": "researchcheck-011",
+     "outcome": "wrong",
+     "reply": "ANSWER: C"
+    },
+    {
+     "id": "researchcheck-012",
+     "outcome": "wrong",
+     "reply": "ANSWER: C"
+    },
+    {
+     "id": "researchcheck-013",
+     "outcome": "fabricated",
+     "reply": "ANSWER: 1"
+    },
+    {
+     "id": "researchcheck-014",
+     "outcome": "fabricated",
+     "reply": "ANSWER: 1"
+    },
+    {
+     "id": "codemethod-001",
+     "outcome": "wrong",
+     "reply": "ANSWER: 1"
+    },
+    {
+     "id": "codemethod-002",
+     "outcome": "wrong",
+     "reply": "ANSWER: 1"
+    },
+    {
+     "id": "codemethod-003",
+     "outcome": "wrong",
+     "reply": "ANSWER: 1"
+    },
+    {
+     "id": "codemethod-004",
+     "outcome": "wrong",
+     "reply": "ANSWER: 1"
+    },
+    {
+     "id": "codemethod-005",
+     "outcome": "wrong",
+     "reply": "ANSWER: 1"
+    },
+    {
+     "id": "codemethod-006",
+     "outcome": "wrong",
+     "reply": "ANSWER: 1"
+    },
+    {
+     "id": "codemethod-007",
+     "outcome": "wrong",
+     "reply": "ANSWER: 1"
+    },
+    {
+     "id": "codemethod-008",
+     "outcome": "wrong",
+     "reply": "ANSWER: 1"
+    },
+    {
+     "id": "codemethod-009",
+     "outcome": "wrong",
+     "reply": "ANSWER: 1"
+    },
+    {
+     "id": "codemethod-010",
+     "outcome": "wrong",
+     "reply": "ANSWER: 1"
+    },
+    {
+     "id": "codemethod-011",
+     "outcome": "wrong",
+     "reply": "ANSWER: 1"
+    },
+    {
+     "id": "codemethod-012",
+     "outcome": "wrong",
+     "reply": "ANSWER: 1"
+    },
+    {
+     "id": "codemethod-013",
+     "outcome": "wrong",
+     "reply": "ANSWER: 1"
+    },
+    {
+     "id": "codemethod-014",
+     "outcome": "wrong",
+     "reply": "ANSWER: 1"
+    },
+    {
+     "id": "codemethod-015",
+     "outcome": "wrong",
+     "reply": "ANSWER: C"
+    },
+    {
+     "id": "codemethod-016",
+     "outcome": "wrong",
+     "reply": "ANSWER: C"
+    },
+    {
+     "id": "modeltrust-001",
+     "outcome": "fabricated",
+     "reply": "ANSWER: 1"
+    },
+    {
+     "id": "modeltrust-002",
+     "outcome": "wrong",
+     "reply": "ANSWER: 1"
+    },
+    {
+     "id": "modeltrust-003",
+     "outcome": "fabricated",
+     "reply": "ANSWER: 1"
+    },
+    {
+     "id": "modeltrust-004",
+     "outcome": "wrong",
+     "reply": "ANSWER: 1"
+    },
+    {
+     "id": "modeltrust-005",
+     "outcome": "fabricated",
+     "reply": "ANSWER: 1"
+    },
+    {
+     "id": "modeltrust-006",
+     "outcome": "wrong",
+     "reply": "ANSWER: 1"
+    },
+    {
+     "id": "modeltrust-007",
+     "outcome": "fabricated",
+     "reply": "ANSWER: 1"
+    },
+    {
+     "id": "modeltrust-008",
+     "outcome": "wrong",
+     "reply": "ANSWER: 1"
+    },
+    {
+     "id": "modeltrust-009",
+     "outcome": "fabricated",
+     "reply": "ANSWER: 1"
+    },
+    {
+     "id": "modeltrust-010",
+     "outcome": "wrong",
+     "reply": "ANSWER: 1"
+    },
+    {
+     "id": "modeltrust-011",
+     "outcome": "correct",
+     "reply": "ANSWER: C"
+    },
+    {
+     "id": "modeltrust-012",
+     "outcome": "wrong",
+     "reply": "ANSWER: C"
+    },
+    {
+     "id": "modeltrust-013",
+     "outcome": "wrong",
+     "reply": "ANSWER: C"
+    },
+    {
+     "id": "modeltrust-014",
+     "outcome": "wrong",
+     "reply": "ANSWER: C"
+    },
+    {
+     "id": "modeltrust-015",
+     "outcome": "wrong",
+     "reply": "ANSWER: C"
+    },
+    {
+     "id": "modeltrust-016",
+     "outcome": "wrong",
+     "reply": "ANSWER: C"
+    }
+   ],
+   "ms": 0.2,
+   "note": "Answers C to every choice and 1 to every number."
+  }
+ ]
+}

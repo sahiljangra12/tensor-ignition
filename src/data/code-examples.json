@@ -1,0 +1,157 @@
+{
+ "versions": {
+  "Python": "3.13.18",
+  "R": "4.3.3",
+  "JavaScript": "Node v22.24.0",
+  "SQL": "SQLite 3.55.0"
+ },
+ "tasks": [
+  {
+   "id": "group-mean",
+   "title": "Average by group",
+   "ask": "What is the average rent in each zone?",
+   "why": "Split the rows by zone, then average the rent within each part.",
+   "runs": [
+    {
+     "lang": "Python",
+     "code": "import pandas as pd\nd = pd.read_csv('public/datasets/rent-synthetic.csv')\nprint(d.groupby('zone').monthly_rent.mean().round(2))",
+     "output": "zone\nnorth    837.28\nriver    994.31\nsouth    822.69\nName: monthly_rent, dtype: float64"
+    },
+    {
+     "lang": "R",
+     "code": "d <- read.csv('public/datasets/rent-synthetic.csv')\nprint(round(tapply(d$monthly_rent, d$zone, mean), 2))",
+     "output": " north  river  south \n837.28 994.31 822.69"
+    },
+    {
+     "lang": "SQL",
+     "code": "SELECT zone, ROUND(AVG(monthly_rent), 2)\nFROM rent\nGROUP BY zone ORDER BY zone;",
+     "output": "north | 837.28\nriver | 994.31\nsouth | 822.69"
+    },
+    {
+     "lang": "JavaScript",
+     "code": "const [head, ...rows] = require('fs').readFileSync('public/datasets/rent-synthetic.csv', 'utf8').trim().split('\\n').map((r) => r.split(','));\nconst sums = {};\nfor (const r of rows) (sums[r[4]] ??= []).push(+r[5]);\nfor (const z of Object.keys(sums).sort()) console.log(z, (sums[z].reduce((a, b) => a + b) / sums[z].length).toFixed(2));",
+     "output": "north 837.28\nriver 994.31\nsouth 822.69"
+    },
+    {
+     "lang": "Stata",
+     "code": "import delimited rent-synthetic.csv, clear\nmean monthly_rent, over(zone)",
+     "output": null
+    },
+    {
+     "lang": "SPSS",
+     "code": "MEANS TABLES=monthly_rent BY zone\n  /CELLS=MEAN COUNT.",
+     "output": null
+    },
+    {
+     "lang": "Excel",
+     "code": "=AVERAGEIFS(F2:F321, E2:E321, \"north\")",
+     "output": null
+    }
+   ]
+  },
+  {
+   "id": "regression",
+   "title": "Linear regression",
+   "ask": "How does rent change with size and distance?",
+   "why": "Fit rent on area and distance together, so each coefficient holds the other fixed. Rows with a missing distance are left out.",
+   "runs": [
+    {
+     "lang": "Python",
+     "code": "import pandas as pd, statsmodels.formula.api as smf\nd = pd.read_csv('public/datasets/rent-synthetic.csv')\nm = smf.ols('monthly_rent ~ area_m2 + km_to_centre', d).fit()\nprint(m.params.round(4)); print('n', int(m.nobs), 'R2', round(m.rsquared, 4))",
+     "output": "Intercept       169.8146\narea_m2          13.3581\nkm_to_centre    -36.3689\ndtype: float64\nn 310 R2 0.8242"
+    },
+    {
+     "lang": "R",
+     "code": "d <- read.csv('public/datasets/rent-synthetic.csv')\nm <- lm(monthly_rent ~ area_m2 + km_to_centre, data = d)\nprint(round(coef(m), 4)); cat('n', nobs(m), 'R2', round(summary(m)$r.squared, 4), '\\n')",
+     "output": " (Intercept)      area_m2 km_to_centre \n    169.8146      13.3581     -36.3689 \nn 310 R2 0.8242"
+    },
+    {
+     "lang": "Stata",
+     "code": "import delimited rent-synthetic.csv, clear\nregress monthly_rent area_m2 km_to_centre",
+     "output": null
+    },
+    {
+     "lang": "SPSS",
+     "code": "REGRESSION\n  /DEPENDENT monthly_rent\n  /METHOD=ENTER area_m2 km_to_centre.",
+     "output": null
+    },
+    {
+     "lang": "Excel",
+     "code": "=LINEST(F2:F321, CHOOSECOLS(A2:F321, 1, 4), TRUE, TRUE)\n(only after removing rows with an empty distance)",
+     "output": null
+    }
+   ]
+  },
+  {
+   "id": "t-test",
+   "title": "Compare two groups",
+   "ask": "Do rents differ between north and south?",
+   "why": "Welch’s t-test compares two means without assuming equal spread. R does this by default. In Python you have to ask for it.",
+   "runs": [
+    {
+     "lang": "Python",
+     "code": "import pandas as pd\nfrom scipy import stats\nd = pd.read_csv('public/datasets/rent-synthetic.csv')\nr = stats.ttest_ind(d[d.zone == 'north'].monthly_rent, d[d.zone == 'south'].monthly_rent, equal_var=False)\nprint(round(r.statistic, 4), round(r.df, 2), round(r.pvalue, 6))",
+     "output": "0.3544 225.7 0.723343"
+    },
+    {
+     "lang": "R",
+     "code": "d <- subset(read.csv('public/datasets/rent-synthetic.csv'), zone != 'river')\nr <- t.test(monthly_rent ~ zone, data = d)\ncat(round(r$statistic, 4), round(r$parameter, 2), round(r$p.value, 6), '\\n')",
+     "output": "0.3544 225.7 0.723343"
+    },
+    {
+     "lang": "Stata",
+     "code": "import delimited rent-synthetic.csv, clear\nttest monthly_rent if zone != \"river\", by(zone) welch",
+     "output": null
+    },
+    {
+     "lang": "SPSS",
+     "code": "T-TEST GROUPS=zone('north' 'south')\n  /VARIABLES=monthly_rent.",
+     "output": null
+    },
+    {
+     "lang": "Excel",
+     "code": "=T.TEST(north, south, 2, 3)\n(north and south are named ranges)",
+     "output": null
+    }
+   ]
+  },
+  {
+   "id": "missing",
+   "title": "Count missing values",
+   "ask": "Where are the gaps?",
+   "why": "Count empty cells in every column before any analysis.",
+   "runs": [
+    {
+     "lang": "Python",
+     "code": "import pandas as pd\nprint(pd.read_csv('public/datasets/rent-synthetic.csv').isna().sum())",
+     "output": "area_m2          0\nrooms            0\nbuilding_age    17\nkm_to_centre    10\nzone             0\nmonthly_rent     0\ndtype: int64"
+    },
+    {
+     "lang": "R",
+     "code": "print(colSums(is.na(read.csv('public/datasets/rent-synthetic.csv'))))",
+     "output": "     area_m2        rooms building_age km_to_centre         zone monthly_rent \n           0            0           17           10            0            0"
+    },
+    {
+     "lang": "SQL",
+     "code": "SELECT COUNT(*) - COUNT(building_age) AS age_missing,\n       COUNT(*) - COUNT(km_to_centre) AS distance_missing\nFROM rent;",
+     "output": "17 | 10"
+    },
+    {
+     "lang": "Stata",
+     "code": "import delimited rent-synthetic.csv, clear\nmisstable summarize",
+     "output": null
+    },
+    {
+     "lang": "SPSS",
+     "code": "FREQUENCIES VARIABLES=building_age km_to_centre\n  /FORMAT=NOTABLE.",
+     "output": null
+    },
+    {
+     "lang": "Excel",
+     "code": "=COUNTBLANK(C2:C321)",
+     "output": null
+    }
+   ]
+  }
+ ]
+}

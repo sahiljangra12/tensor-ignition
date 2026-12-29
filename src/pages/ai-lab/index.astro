@@ -1,0 +1,9 @@
+---
+import Base from '../../layouts/Base.astro'; import Head from '../../components/Head.astro'; import { url } from '../../lib/site.ts'; import { EXPERIMENTS } from '../../lab/experiments.ts';
+const G = ['Models', 'Learning', 'Structure', 'Evaluation', 'Uncertainty', 'Language'].map((g) => [g, EXPERIMENTS.filter((e) => e.group === g)] as const);
+---
+<Base title="AI Lab" desc="Interactive experiments in machine learning and statistics. Every number is computed in your browser.">
+<Head title="AI Lab" lead="Pick a question, move a control, and watch the answer change. Every number and curve is computed on your device from the settings you see." />
+<div class="wrap" style="padding-bottom:88px"><a class="big" href={url('/neural-lab/')}><div><h2>Neural network lab</h2><p>Choose the data, the layers and the learning rate. Train, pause, step, and compare runs.</p></div><span class="btn main">Open the lab</span></a>
+{G.map(([g, L]) => <div class="two grp"><h2>{g}</h2><div class="list">{L.map((e) => <a style="grid-template-columns:1fr" href={url(`/ai-lab/${e.id}/`)}><h3>{e.title}</h3><p>{e.ask}</p></a>)}</div></div>)}</div></Base>
+<style>.big{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;border:1px solid var(--line);border-radius:14px;background:var(--carbon);padding:clamp(24px,3vw,44px);text-decoration:none;color:var(--mute)}.big:hover{border-color:var(--line2)}.big p{margin:10px 0 0;font-size:1.1rem}.grp{margin-top:72px}.grp>h2{font-size:1.75rem}</style>

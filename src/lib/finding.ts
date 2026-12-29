@@ -1,0 +1,4 @@
+import type { Finding } from './review.ts';
+import { esc } from './dom.ts';
+const I = { problem: '<path d="M9 1.5 17 16H1z" fill="none" stroke="var(--bad)" stroke-width="1.7"/><path d="M9 7v4M9 13.2v.6" stroke="var(--bad)" stroke-width="1.8"/>', check: '<circle cx="9" cy="9" r="7.4" fill="none" stroke="var(--amber)" stroke-width="1.7"/><path d="M9 5v5M9 12.4v.6" stroke="var(--amber)" stroke-width="1.8"/>', ok: '<path d="m2.5 9.5 4.2 4.2L15.5 4.5" fill="none" stroke="var(--good)" stroke-width="2"/>' }, L = { problem: 'Problem', check: 'To check', ok: 'Fine' };
+export const findingHtml = (f: Finding) => `<div class="find-i" data-level="${f.level}"><svg viewBox="0 0 18 18" role="img" aria-label="${L[f.level]}">${I[f.level]}</svg><h4>${esc(f.title)}</h4><p>${esc(f.text)}</p>${f.quote ? `<blockquote>${esc(f.quote)}</blockquote>` : ''}</div>`;

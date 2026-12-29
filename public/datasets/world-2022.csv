@@ -1,0 +1,195 @@
+country,region,income_group,gdp_per_capita_ppp,life_expectancy,electricity_access_pct,population
+Afghanistan,"Middle East, North Africa, Afghanistan & Pakistan",Low income,1982,65.62,85.3,40578842
+Angola,Sub-Saharan Africa,Lower middle income,8751,64.25,48.5,35635029
+Albania,Europe & Central Asia,Upper middle income,19363,78.77,100.0,2451636
+Andorra,Europe & Central Asia,High income,63913,84.02,100.0,79705
+United Arab Emirates,"Middle East, North Africa, Afghanistan & Pakistan",High income,70076,80.49,100.0,10074977
+Argentina,Latin America & Caribbean,Upper middle income,27825,75.81,100.0,45407904
+Armenia,Europe & Central Asia,Upper middle income,17886,74.77,100.0,2969200
+Antigua and Barbuda,Latin America & Caribbean,High income,27786,77.48,100.0,92840
+Australia,East Asia & Pacific,High income,60263,83.2,100.0,26018721
+Austria,Europe & Central Asia,High income,65771,81.3,100.0,9041851
+Azerbaijan,Europe & Central Asia,Upper middle income,21051,74.12,100.0,10141756
+Burundi,Sub-Saharan Africa,Low income,1028,62.88,10.3,13321097
+Belgium,Europe & Central Asia,High income,62603,81.75,100.0,11680210
+Benin,Sub-Saharan Africa,Lower middle income,4228,60.48,56.5,13759501
+Burkina Faso,Sub-Saharan Africa,Low income,2469,60.7,19.5,22509038
+Bangladesh,South Asia,Lower middle income,7888,74.27,99.4,169384897
+Bulgaria,Europe & Central Asia,High income,32209,74.16,100.0,6465097
+Bahrain,"Middle East, North Africa, Afghanistan & Pakistan",High income,57573,80.99,100.0,1524693
+"Bahamas, The",Latin America & Caribbean,High income,35130,74.49,100.0,397538
+Bosnia and Herzegovina,Europe & Central Asia,Upper middle income,19298,76.78,100.0,3204802
+Belarus,Europe & Central Asia,Upper middle income,26538,74.1,100.0,9228071
+Belize,Latin America & Caribbean,Upper middle income,12564,72.19,98.6,402733
+Bolivia,Latin America & Caribbean,Lower middle income,11488,67.43,99.9,12077154
+Brazil,Latin America & Caribbean,Upper middle income,18554,74.87,100.0,210306415
+Barbados,Latin America & Caribbean,High income,20495,75.68,100.0,282318
+Brunei Darussalam,East Asia & Pacific,High income,76358,72.92,100.0,455370
+Bhutan,South Asia,Lower middle income,14061,72.75,100.0,780914
+Botswana,Sub-Saharan Africa,Upper middle income,18647,68.75,75.9,2439892
+Central African Republic,Sub-Saharan Africa,Low income,1751,18.82,15.7,5098039
+Canada,North America,High income,58583,81.09,100.0,38950132
+Switzerland,Europe & Central Asia,High income,85762,83.6,100.0,8777088
+Chile,Latin America & Caribbean,High income,29560,79.18,100.0,19553036
+China,East Asia & Pacific,Upper middle income,21499,78.2,100.0,1412175000
+Cote d'Ivoire,Sub-Saharan Africa,Lower middle income,6272,61.56,70.4,30395002
+Cameroon,Sub-Saharan Africa,Lower middle income,4844,62.44,71.0,27632771
+"Congo, Dem. Rep.",Sub-Saharan Africa,Low income,1484,60.98,21.5,102396968
+"Congo, Rep.",Sub-Saharan Africa,Lower middle income,6205,65.0,50.6,6035104
+Colombia,Latin America & Caribbean,Upper middle income,18459,76.51,100.0,51737944
+Comoros,Sub-Saharan Africa,Lower middle income,3466,66.48,89.9,834188
+Cabo Verde,Sub-Saharan Africa,Upper middle income,8850,75.91,97.1,519741
+Costa Rica,Latin America & Caribbean,High income,25290,79.32,100.0,5081765
+Cuba,Latin America & Caribbean,Upper middle income,,77.63,100.0,11059820
+Cyprus,Europe & Central Asia,High income,50907,80.43,100.0,1331370
+Czechia,Europe & Central Asia,High income,48391,78.93,100.0,10672118
+Germany,Europe & Central Asia,High income,64346,80.61,100.0,83177813
+Djibouti,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,6181,65.54,65.0,1137096
+Dominica,Latin America & Caribbean,Upper middle income,17551,71.08,100.0,66826
+Denmark,Europe & Central Asia,High income,69089,81.3,100.0,5903037
+Dominican Republic,Latin America & Caribbean,Upper middle income,22987,74.21,98.1,11230734
+Algeria,"Middle East, North Africa, Afghanistan & Pakistan",Upper middle income,14782,76.13,100.0,45477389
+Ecuador,Latin America & Caribbean,Upper middle income,14187,76.58,100.0,17823897
+"Egypt, Arab Rep.","Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,16360,71.01,100.0,112618250
+Eritrea,Sub-Saharan Africa,Low income,,67.79,55.4,3409447
+Spain,Europe & Central Asia,High income,46733,83.13,100.0,47786102
+Estonia,Europe & Central Asia,High income,43966,77.84,100.0,1348840
+Ethiopia,Sub-Saharan Africa,Low income,2656,66.9,55.0,125384287
+Finland,Europe & Central Asia,High income,56962,81.19,100.0,5556106
+Fiji,East Asia & Pacific,Upper middle income,12118,67.15,92.0,919422
+France,Europe & Central Asia,High income,53611,82.13,100.0,68263853
+"Micronesia, Fed. Sts.",East Asia & Pacific,Upper middle income,3816,66.96,85.3,112114
+Gabon,Sub-Saharan Africa,Upper middle income,18662,67.71,93.5,2430747
+United Kingdom,Europe & Central Asia,High income,54217,81.01,100.0,67636000
+Georgia,Europe & Central Asia,Upper middle income,20475,74.14,100.0,3801562
+Ghana,Sub-Saharan Africa,Lower middle income,6728,65.25,85.1,33149152
+Guinea,Sub-Saharan Africa,Lower middle income,5872,60.43,47.7,14055137
+"Gambia, The",Sub-Saharan Africa,Low income,2863,64.86,65.4,2636470
+Guinea-Bissau,Sub-Saharan Africa,Low income,2599,63.6,37.4,2105529
+Equatorial Guinea,Sub-Saharan Africa,Upper middle income,16933,63.35,67.0,1803545
+Greece,Europe & Central Asia,High income,35849,80.79,100.0,10431748
+Grenada,Latin America & Caribbean,Upper middle income,16375,75.15,94.2,116913
+Guatemala,Latin America & Caribbean,Upper middle income,12144,71.21,99.1,17847877
+Guyana,Latin America & Caribbean,High income,37068,69.89,93.0,821637
+Honduras,Latin America & Caribbean,Lower middle income,6353,72.72,94.4,10463872
+Croatia,Europe & Central Asia,High income,40177,77.58,100.0,3855641
+Haiti,Latin America & Caribbean,Lower middle income,3030,63.95,49.3,11503606
+Hungary,Europe & Central Asia,High income,40445,75.87,100.0,9644437
+Indonesia,East Asia & Pacific,Upper middle income,13334,70.92,100.0,278830529
+India,South Asia,Lower middle income,8366,71.7,99.2,1425423212
+Ireland,Europe & Central Asia,High income,123754,82.51,100.0,5212836
+"Iran, Islamic Rep.","Middle East, North Africa, Afghanistan & Pakistan",Upper middle income,16378,76.8,100.0,89524246
+Iraq,"Middle East, North Africa, Afghanistan & Pakistan",Upper middle income,12104,72.04,100.0,44070551
+Iceland,Europe & Central Asia,High income,66581,82.12,100.0,382003
+Israel,"Middle East, North Africa, Afghanistan & Pakistan",High income,48132,82.7,100.0,9557500
+Italy,Europe & Central Asia,High income,52266,82.7,100.0,59013667
+Jamaica,Latin America & Caribbean,Upper middle income,11097,71.48,100.0,2839144
+Jordan,"Middle East, North Africa, Afghanistan & Pakistan",Upper middle income,10158,77.09,100.0,11256263
+Japan,East Asia & Pacific,High income,46819,84.0,100.0,125124989
+Kazakhstan,Europe & Central Asia,Upper middle income,33506,73.5,100.0,20034609
+Kenya,Sub-Saharan Africa,Lower middle income,5492,63.55,76.0,54252461
+Kyrgyz Republic,Europe & Central Asia,Lower middle income,6140,72.05,99.7,6975220
+Cambodia,East Asia & Pacific,Lower middle income,6458,70.53,92.3,17201724
+Kiribati,East Asia & Pacific,Lower middle income,3108,66.27,94.4,130469
+St. Kitts and Nevis,Latin America & Caribbean,High income,29750,70.31,100.0,46709
+"Korea, Rep.",East Asia & Pacific,High income,53366,82.68,100.0,51672569
+Kuwait,"Middle East, North Africa, Afghanistan & Pakistan",High income,51380,80.59,100.0,4589643
+Lao PDR,East Asia & Pacific,Lower middle income,8183,68.72,100.0,7559007
+Lebanon,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,10599,78.0,100.0,5744489
+Liberia,Sub-Saharan Africa,Low income,1579,61.93,31.8,5373294
+Libya,"Middle East, North Africa, Afghanistan & Pakistan",Upper middle income,11409,74.46,70.0,7223805
+St. Lucia,Latin America & Caribbean,Upper middle income,22811,72.67,100.0,178781
+Liechtenstein,Europe & Central Asia,High income,,84.12,100.0,39493
+Sri Lanka,South Asia,Upper middle income,13249,77.3,100.0,22181000
+Lesotho,Sub-Saharan Africa,Lower middle income,2578,56.81,50.0,2286110
+Lithuania,Europe & Central Asia,High income,46091,75.64,100.0,2831639
+Luxembourg,Europe & Central Asia,High income,132571,82.95,100.0,653103
+Latvia,Europe & Central Asia,High income,37549,74.28,100.0,1883930
+Morocco,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,8690,75.16,100.0,37329064
+Monaco,Europe & Central Asia,High income,,85.75,100.0,38931
+Moldova,Europe & Central Asia,Upper middle income,15350,71.55,100.0,2528654
+Madagascar,Sub-Saharan Africa,Low income,1602,63.07,36.1,30437261
+Maldives,South Asia,Upper middle income,21358,80.76,100.0,524106
+Mexico,Latin America & Caribbean,Upper middle income,21392,73.97,100.0,128613117
+Marshall Islands,East Asia & Pacific,Upper middle income,6938,66.72,100.0,40077
+North Macedonia,Europe & Central Asia,Upper middle income,23847,74.42,100.0,1831712
+Mali,Sub-Saharan Africa,Low income,2814,60.03,53.0,23072640
+Malta,"Middle East, North Africa, Afghanistan & Pakistan",High income,57761,82.3,100.0,531113
+Myanmar,East Asia & Pacific,Lower middle income,5350,66.51,73.7,53756787
+Montenegro,Europe & Central Asia,Upper middle income,25583,76.19,100.0,623591
+Mongolia,East Asia & Pacific,Upper middle income,15267,71.9,100.0,3443458
+Mozambique,Sub-Saharan Africa,Low income,1477,63.01,33.2,32656246
+Mauritania,Sub-Saharan Africa,Lower middle income,6053,68.28,49.0,4875637
+Mauritius,Sub-Saharan Africa,Upper middle income,27064,73.51,100.0,1262523
+Malawi,Sub-Saharan Africa,Low income,1660,66.04,14.0,20568728
+Malaysia,East Asia & Pacific,Upper middle income,32129,75.44,100.0,34695493
+Namibia,Sub-Saharan Africa,Lower middle income,9953,64.19,56.2,2889662
+Niger,Sub-Saharan Africa,Low income,1725,60.4,19.5,25311973
+Nigeria,Sub-Saharan Africa,Lower middle income,7752,54.08,60.5,223150896
+Nicaragua,Latin America & Caribbean,Lower middle income,7278,74.46,86.5,6730654
+Netherlands,Europe & Central Asia,High income,71324,81.61,100.0,17700982
+Norway,Europe & Central Asia,High income,95110,82.51,100.0,5457127
+Nepal,South Asia,Lower middle income,4763,70.09,91.3,29715436
+Naoero,East Asia & Pacific,High income,12019,61.93,100.0,11801
+New Zealand,East Asia & Pacific,High income,49843,81.96,100.0,5081700
+Oman,"Middle East, North Africa, Afghanistan & Pakistan",High income,39780,77.91,100.0,4730226
+Pakistan,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,5535,67.42,95.0,243700667
+Panama,Latin America & Caribbean,High income,33915,79.32,95.0,4400773
+Peru,Latin America & Caribbean,Upper middle income,15567,76.83,96.2,33475438
+Philippines,East Asia & Pacific,Upper middle income,9457,69.47,94.8,113964338
+Palau,East Asia & Pacific,High income,16259,68.92,100.0,17759
+Papua New Guinea,East Asia & Pacific,Lower middle income,4126,65.27,19.0,10203169
+Poland,Europe & Central Asia,High income,43405,77.16,100.0,36821749
+"Korea, Dem. People's Rep.",East Asia & Pacific,Low income,,73.64,54.7,26328845
+Portugal,Europe & Central Asia,High income,39811,81.63,100.0,10764411
+Paraguay,Latin America & Caribbean,Upper middle income,15223,72.32,100.0,6760464
+West Bank and Gaza,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,5753,76.66,100.0,5043612
+Qatar,"Middle East, North Africa, Afghanistan & Pakistan",High income,104947,81.86,100.0,2932241
+Romania,Europe & Central Asia,High income,39328,75.15,100.0,19049163
+Russian Federation,Europe & Central Asia,High income,38215,72.55,100.0,144236933
+Rwanda,Sub-Saharan Africa,Low income,2983,67.53,50.6,13651030
+Saudi Arabia,"Middle East, North Africa, Afghanistan & Pakistan",High income,67179,77.31,100.0,32175224
+Sudan,Sub-Saharan Africa,Low income,3132,65.69,63.2,49383346
+Senegal,Sub-Saharan Africa,Lower middle income,4829,67.79,67.9,17651103
+Singapore,East Asia & Pacific,High income,134828,82.9,100.0,5637022
+Solomon Islands,East Asia & Pacific,Lower middle income,2330,70.41,76.0,781066
+Sierra Leone,Sub-Saharan Africa,Low income,2935,61.27,29.4,8276807
+El Salvador,Latin America & Caribbean,Upper middle income,11086,71.97,100.0,6280319
+San Marino,Europe & Central Asia,High income,70888,85.71,100.0,33755
+"Somalia, Fed. Rep.",Sub-Saharan Africa,Low income,1401,53.93,48.9,17801897
+Serbia,Europe & Central Asia,Upper middle income,24652,75.24,100.0,6664449
+South Sudan,Sub-Saharan Africa,Low income,,57.2,8.4,11021177
+Sao Tome and Principe,Sub-Saharan Africa,Lower middle income,5632,69.24,78.0,226305
+Suriname,Latin America & Caribbean,Upper middle income,18743,73.25,99.0,623164
+Slovak Republic,Europe & Central Asia,High income,38649,76.97,100.0,5431752
+Slovenia,Europe & Central Asia,High income,47040,81.28,100.0,2112076
+Sweden,Europe & Central Asia,High income,62545,83.06,100.0,10486941
+Eswatini,Sub-Saharan Africa,Lower middle income,9925,63.03,82.3,1218917
+Seychelles,Sub-Saharan Africa,High income,27276,74.51,100.0,119878
+Syrian Arab Republic,"Middle East, North Africa, Afghanistan & Pakistan",Low income,4579,72.79,89.0,22462173
+Chad,Sub-Saharan Africa,Low income,2449,54.53,11.7,18455316
+Togo,Sub-Saharan Africa,Lower middle income,3086,62.29,57.2,8068616
+Thailand,East Asia & Pacific,Upper middle income,20768,75.29,99.9,71735329
+Tajikistan,Europe & Central Asia,Lower middle income,4214,71.56,100.0,10182222
+Turkmenistan,Europe & Central Asia,Upper middle income,16944,69.91,100.0,7230193
+Timor-Leste,East Asia & Pacific,Lower middle income,5367,67.37,99.7,1369295
+Tonga,East Asia & Pacific,Upper middle income,6811,72.64,100.0,105042
+Trinidad and Tobago,Latin America & Caribbean,High income,30851,73.33,100.0,1365805
+Tunisia,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,12712,76.05,100.0,12119334
+Turkiye,Europe & Central Asia,Upper middle income,33521,77.59,100.0,84979913
+Tuvalu,East Asia & Pacific,Upper middle income,5188,66.85,100.0,9992
+Tanzania,Sub-Saharan Africa,Lower middle income,3547,66.88,45.8,64711821
+Uganda,Sub-Saharan Africa,Low income,2725,67.67,47.1,47312719
+Ukraine,Europe & Central Asia,Upper middle income,13787,72.66,100.0,41048766
+Uruguay,Latin America & Caribbean,High income,30840,76.47,100.0,3390913
+United States,North America,High income,72829,77.43,100.0,333996304
+Uzbekistan,Europe & Central Asia,Lower middle income,11554,72.15,100.0,34938955
+St. Vincent and the Grenadines,Latin America & Caribbean,Upper middle income,17134,71.19,100.0,102046
+"Venezuela, RB",Latin America & Caribbean,Lower middle income,,72.57,100.0,28213017
+Viet Nam,East Asia & Pacific,Upper middle income,12980,74.5,100.0,99680655
+Vanuatu,East Asia & Pacific,Lower middle income,3659,71.3,70.0,313046
+Samoa,East Asia & Pacific,Upper middle income,6450,71.55,98.3,215261
+"Yemen, Rep.","Middle East, North Africa, Afghanistan & Pakistan",Low income,,67.95,76.0,38222876
+South Africa,Sub-Saharan Africa,Upper middle income,14380,65.45,86.5,62378410
+Zambia,Sub-Saharan Africa,Lower middle income,3585,65.28,47.8,20152938
+Zimbabwe,Sub-Saharan Africa,Lower middle income,5037,62.36,50.1,16069056

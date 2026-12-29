@@ -1,0 +1,65 @@
+name: Maintenance
+# Times are UTC. 10:23 is 05:23 in New York in winter and 06:23 in summer.
+on:
+  schedule:
+    - cron: "23 10 * * *" # every day: is the live site up, do product links work
+    - cron: "41 10 * * 0" # Sunday: recompute everything independently
+  workflow_dispatch:
+    inputs:
+      full: { description: "Run the full scientific check", type: boolean, default: true }
+permissions:
+  contents: read
+concurrency: { group: maintenance, cancel-in-progress: false }
+defaults:
+  run:
+    shell: bash
+jobs:
+  live:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with: { persist-credentials: false }
+      - run: python3 scripts/check_live.py https://sahiljangra12.github.io/tensor-ignition/ | tee -a "$GITHUB_STEP_SUMMARY"
+  science:
+    if: github.event.schedule == '41 10 * * 0' || inputs.full
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with: { persist-credentials: false }
+      - run: scripts/guard.sh
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
+        with: { node-version: 22, cache: npm }
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
+        with: { python-version: "3.13", cache: pip }
+      - run: npm ci --no-audit --no-fund && pip install -q -r requirements.txt && sudo apt-get update -q && sudo apt-get install -y -q r-base-core r-cran-jsonlite
+      - name: New reference values from Python and R, compared with the engine
+        run: make reference
+      - name: Every test
+        run: make validate
+      - name: Repeat the studies
+        run: make reproduce EXPERIMENT=TI-2026-001 && make reproduce EXPERIMENT=TI-2026-002 | tail -1 | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Second implementation of the studies
+        run: python3 validation/python/studies.py | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Benchmark answers and local systems
+        run: |
+          cp benchmarks/items.json /tmp/items.json && python3 benchmarks/build.py && cmp benchmarks/items.json /tmp/items.json
+          make benchmark | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Known weaknesses in packages
+        run: npm audit --audit-level=high
+  papers:
+    if: github.event.schedule == '41 10 * * 0' || inputs.full
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with: { persist-credentials: false }
+      - name: Our references against Crossref and arXiv
+        run: python3 scripts/check_citations.py | tee /tmp/c.txt; grep -c "'match'" /tmp/c.txt | sed 's/$/ references match/' >> "$GITHUB_STEP_SUMMARY"
+      - name: New papers, for a person to read
+        if: ${{ !cancelled() }}
+        run: python3 scripts/discover_literature.py | tee -a "$GITHUB_STEP_SUMMARY" > papers.md
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
+        if: ${{ !cancelled() }}
+        with: { name: papers, path: papers.md, retention-days: 60 }

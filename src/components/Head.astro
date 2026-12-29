@@ -1,0 +1,6 @@
+---
+import { url } from '../lib/site.ts';
+interface Props { title: string; lead?: string; back?: [string, string] }
+const { title, lead, back } = Astro.props;
+---
+<header class="ph wrap">{back && <div class="crumb"><a href={url(back[1])}>← {back[0]}</a></div>}<h1>{title}</h1>{lead && <p class="lead">{lead}</p>}<slot /></header>

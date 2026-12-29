@@ -1,0 +1,14 @@
+[
+ {"m": 1, "title": "Statistical reasoning", "text": "How do AI systems handle probability, regression and interpretation?", "needs": "Access to AI models", "base": "TensorStat and ModelTrust are ready"},
+ {"m": 2, "title": "Understanding datasets", "text": "How do AI systems read tables, units and gaps?", "needs": "Access to AI models", "base": "DataContext is ready"},
+ {"m": 3, "title": "Scientific citations", "text": "Are AI-written references real, and do they support the claim?", "needs": "Access to AI models", "base": "The citation checker is ready"},
+ {"m": 4, "title": "Mathematical computation", "text": "Reasoning in words compared with running a calculation", "needs": "Access to AI models", "base": "NumericCore is ready"},
+ {"m": 5, "title": "AI-assisted programming", "text": "Original tasks with independently tested outputs", "needs": "Access to AI models", "base": "CodeMethod covers reading code, not yet writing it"},
+ {"m": 6, "title": "Local AI", "text": "What small open-weight models can do in a browser, and what they cost the device", "needs": "Test devices", "base": "One candidate model listed"},
+ {"m": 7, "title": "Charts", "text": "Are AI-made charts correct, well chosen and rightly read?", "needs": "Access to AI models", "base": "Not started"},
+ {"m": 8, "title": "Simple and complex models", "text": "Extends study TI-2026-002 to real tables and tuned models", "needs": "Nothing. Can run locally", "base": "First study done"},
+ {"m": 9, "title": "Several questions in a row", "text": "Do AI systems keep the thread of an analysis?", "needs": "Access to AI models", "base": "Two pilot questions exist"},
+ {"m": 10, "title": "AI in research", "text": "Reproducibility, use of evidence and honesty about uncertainty", "needs": "Access to AI models", "base": "Not started"},
+ {"m": 11, "title": "Cost and efficiency", "text": "Price, waiting time and resources for each finished task", "needs": "A budget for paid models", "base": "Not started"},
+ {"m": 12, "title": "Annual report", "text": "What was completed, what failed, what was corrected", "needs": "The year’s work", "base": "Not started"}
+]

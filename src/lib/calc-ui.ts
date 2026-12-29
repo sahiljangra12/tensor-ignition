@@ -1,0 +1,8 @@
+import { CALCS } from './calculators.ts';
+import { $, esc } from './dom.ts';
+import { showWorked } from './worked.ts';
+const S = $<HTMLSelectElement>('#pick');
+const run = (id: string) => { const c = CALCS.find((x) => x.id === id)!, a = $(`[data-calc="${id}"]`), f = Object.fromEntries(new FormData($<HTMLFormElement>('form', a)).entries()) as Record<string, string>, o = $('.ans', a), code = $('details', a), b = a.querySelector<HTMLElement>('[name=b]')?.closest<HTMLElement>('label'); if (id === 'matrix' && b) b.hidden = !['mul', 'solve'].includes(f.o); try { showWorked(o, c.run(f)); $('pre', a).textContent = c.code(f); code.hidden = false; } catch (e) { o.innerHTML = `<p class="note err">${esc((e as Error).message)}</p>`; code.hidden = true; } };
+const open = () => { const h = location.hash.slice(1), id = CALCS.some((c) => c.id === h) ? h : CALCS[0].id; document.querySelectorAll<HTMLElement>('[data-calc]').forEach((a) => (a.hidden = a.dataset.calc !== id)); document.querySelectorAll('[data-c]').forEach((a) => (a.getAttribute('data-c') === id ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current'))); S.value = id; run(id); };
+document.querySelectorAll<HTMLElement>('[data-c]').forEach((a) => (a.onclick = (e) => { e.preventDefault(); history.replaceState(null, '', '#' + a.dataset.c); open(); })); S.onchange = () => { history.replaceState(null, '', '#' + S.value); open(); }; addEventListener('hashchange', open);
+document.querySelectorAll<HTMLElement>('[data-calc]').forEach((a) => { const f = $<HTMLFormElement>('form', a); f.onsubmit = (e) => e.preventDefault(); f.oninput = () => run(a.dataset.calc!); }); open();

@@ -1,0 +1,7 @@
+import { createHash } from 'node:crypto';
+import { expect, test } from 'vitest';
+import { infer, toGrid } from '../src/lib/digits.ts';
+import { json, near, text } from './util.ts';
+test('the browser model gives scikit-learn’s probabilities', () => { const m = json('public/examples/ti-digits-mlp.json'), r = json('validation/expected/digits.json'); r.X.forEach((x: number[], i: number) => { const p = infer(m, x.map((v) => v / 16)); near(p, r.p[i], 1e-3, 1e-3, `image ${i}`); expect(p.indexOf(Math.max(...p))).toBe(r.p[i].indexOf(Math.max(...r.p[i]))); }); });
+test('the published file is the one that was tested', () => { const c = json('models/registry/ti-digits-mlp.training.json'), t = text('public/examples/ti-digits-mlp.json'); expect(createHash('sha256').update(t).digest('hex')).toBe(c.sha256); const m = JSON.parse(t); expect([...m.W, ...m.B].flat().length).toBe(c.parameters); });
+test('a drawn stroke becomes a centred 8 × 8 image; an empty page gives nothing', () => { const w = 224, a = new Uint8Array(w * w); expect(toGrid(a, w)).toBeNull(); for (let y = 10; y < 100; y++) for (let x = 10; x < 24; x++) a[y * w + x] = 1; const g = toGrid(a, w)!; expect(g.length).toBe(64); expect(Math.max(...g)).toBeLessThanOrEqual(1); const L = [...Array(8).keys()].map((c) => [...Array(8).keys()].reduce((s, r) => s + g[r * 8 + c], 0)); expect(L[3] + L[4]).toBeGreaterThan(0.95 * L.reduce((s, v) => s + v, 0)); });

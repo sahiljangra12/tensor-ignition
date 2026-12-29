@@ -1,0 +1,38 @@
+{
+  "name": "tensor-ignition",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "TensorIgnition: browser-local AI and scientific computing labs with verified numbers",
+  "license": "MIT",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "check": "tsc --noEmit -p tsconfig.json",
+    "test": "vitest run",
+    "e2e": "playwright test",
+    "serve": "node scripts/serve.mjs",
+    "benchmark": "node scripts/benchmark.ts",
+    "studies": "node scripts/studies.ts"
+  },
+  "dependencies": {
+    "@fontsource-variable/geist": "6.0.1",
+    "@fontsource-variable/geist-mono": "6.0.1",
+    "@fontsource-variable/source-serif-4": "6.0.2",
+    "astro": "7.5.4",
+    "katex": "0.19.4"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "4.14.1",
+    "@playwright/test": "1.66.1",
+    "@types/katex": "0.16.8",
+    "@types/node": "26.6.12",
+    "typescript": "5.9.3",
+    "vitest": "5.1.2"
+  },
+  "overrides": {
+    "css-select": "7.0.0",
+    "css-what": "8.1.0",
+    "domutils": "4.1.2"
+  }
+}

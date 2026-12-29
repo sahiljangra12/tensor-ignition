@@ -1,0 +1,12 @@
+import { ask, type Answer } from './ask.ts';
+import { review } from './review.ts';
+import { $, esc, save, tabs } from './dom.ts';
+import { showWorked } from './worked.ts';
+import { findingHtml } from './finding.ts';
+tabs($('#pg')); const q = $<HTMLTextAreaElement>('#q'), a = $('#a'), sv = $('#save'); let last: Answer | null = null;
+function go() { const t0 = performance.now(), r = ask(q.value), ms = performance.now() - t0; last = r; sv.hidden = !r.ok; if (!r.ok) { a.innerHTML = `<p class="say">No answer.</p><p class="note err">${esc(r.reason)}</p>`; return; } a.innerHTML = `<p class="mute">Understood as: ${esc(r.read)}.</p><div class="w"></div><details><summary>Same calculation in Python</summary><div class="code"><pre tabindex="0" role="group" aria-label="Python code">${esc(r.calc.code(r.fields))}</pre><button class="btn sm copy" type="button" data-copy>Copy</button></div></details><p class="small mute" style="margin-top:14px">Computed on this device in ${ms.toFixed(1)} ms by the calculator “${esc(r.calc.title)}”. Assumes: ${esc(r.calc.assume)}</p>`; showWorked($('.w', a), r.worked); }
+$('#ask').addEventListener('submit', (e) => { e.preventDefault(); go(); }); q.onkeydown = (e) => { if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); go(); } }; document.querySelectorAll<HTMLButtonElement>('.ex button').forEach((b) => (b.onclick = () => { q.value = b.textContent!; go(); }));
+sv.onclick = () => { if (last?.ok) save('calculation.json', JSON.stringify({ question: q.value, readAs: last.read, method: last.calc.title, inputs: last.fields, result: { [last.worked.label]: last.worked.result }, steps: last.worked.steps, assumes: last.calc.assume, python: last.calc.code(last.fields), saved: new Date().toISOString() }, null, 1), 'application/json'); };
+const F = $<HTMLTextAreaElement>('#facts'), A = $<HTMLTextAreaElement>('#ans'), D = $<HTMLSelectElement>('#design');
+const chk = () => { $('#found').innerHTML = review(F.value, A.value, D.value as any).map(findingHtml).join(''); };
+$('#rev').addEventListener('submit', (e) => { e.preventDefault(); chk(); }); $('#demo').onclick = () => { F.value = 'Survey of 120 employees, no random assignment. Mean score with training 15.9, without 14.2. 95% CI for the difference 0.3 to 3.1, p = 0.02.'; A.value = 'Training causes higher scores: 15.9 against 14.2, a gain of 1.7 points. There is only a 2% probability that the null hypothesis is true, which proves the programme works. Overall, 64% of employees improved.'; D.value = 'observational'; chk(); };

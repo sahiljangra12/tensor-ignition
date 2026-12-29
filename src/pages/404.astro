@@ -1,0 +1,4 @@
+---
+import Base from '../layouts/Base.astro'; import Head from '../components/Head.astro'; import { url } from '../lib/site.ts';
+---
+<Base title="Page not found" desc="This page does not exist." noindex><Head title="This page does not exist" lead="The address may be mistyped, or the page may have moved."><div class="row" style="margin-top:28px"><a class="btn main" href={url('/')}>Go to the home page</a><a class="btn" href={url('/ai-lab/')}>AI Lab</a></div></Head><div style="height:20vh"></div></Base>

@@ -1,0 +1,4 @@
+---
+import Base from '../layouts/Base.astro'; import Head from '../components/Head.astro'; import U from '../data/updates.json'; import { REPO, url } from '../lib/site.ts';
+---
+<Base title="Updates" desc="Releases and corrections."><Head title="Updates" lead="Releases, new studies and corrections, newest first." /><div class="wrap" style="padding-bottom:88px"><h2 class="sr">Releases</h2><ul class="list">{U.map((u) => <li><div><h3>{u.title}</h3><p class="small" style="margin-top:6px">{u.date}</p></div><p style="color:var(--text)">{u.text}</p></li>)}</ul><h2 style="font-size:1.6rem;margin:64px 0 14px">Corrections</h2><p class="mute read">None since release. Mistakes found before release are described in the <a href={url('/failures/')}>failure observatory</a>.</p><p><a href={`${REPO}/commits/main`}>Every change on GitHub</a></p></div></Base>

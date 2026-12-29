@@ -1,0 +1,7 @@
+---
+// The TensorIgnition mark: a cube whose faces carry a tensor's three kinds of fibre (columns, rows, tubes), lit at the corner they share.
+interface Props { size?: number; mono?: boolean; class?: string }
+const { size = 32, mono = false, class: c } = Astro.props;
+const { fibres, core } = await import('../lib/mark.ts');
+---
+<svg viewBox="0 0 96 96" width={size} height={size} class={c} aria-hidden="true" fill="none"><g fill="currentColor">{fibres.map((d) => <path d={d} />)}</g><path d={core} fill={mono ? 'currentColor' : 'var(--amber, #FF9E57)'} /></svg>
