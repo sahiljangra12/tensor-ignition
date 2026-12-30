@@ -10,7 +10,7 @@ const csp = "default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inl
 <script is:inline src={url('/theme.js')}></script><meta name="theme-color" content="#000000" /><meta name="referrer" content="strict-origin-when-cross-origin" /><link rel="preload" href={mona} as="font" type="font/woff2" crossorigin /><link rel="icon" href={url('/favicon.svg')} type="image/svg+xml" /><link rel="icon" href={url('/favicon.png')} sizes="64x64" type="image/png" /><link rel="apple-touch-icon" href={url('/branding/app-icon-180.png')} /><link rel="manifest" href={url('/site.webmanifest')} />
 <meta property="og:title" content={full} /><meta property="og:description" content={desc} /><meta property="og:image" content={og} /><meta property="og:type" content="website" /><meta name="twitter:card" content="summary_large_image" /></head>
 <body><a class="skip" href="#main">Skip to content</a>
-<Header lab="tensor-ignition" home={url('/')} nav={L(PRIMARY)} groups={FOOT.map(([t, l]) => [t, L(l)] as const)} search={url('/library/')} searchLabel="Search the library" />
+<Header lab="tensor-ignition" home={url('/')} nav={L(PRIMARY)} groups={FOOT.map(([t, l]) => [t, L(l)] as const)} search={url('/library/')} searchLabel="Search TensorIgnition" find="Search TensorIgnition" />
 <main id="main"><slot /></main>
 <Footer lab="tensor-ignition" about="Igniting machine intelligence. Everything on this site runs in your browser. Nothing you type or open is sent anywhere." groups={FOOT.map(([t, l], i) => [t, i === 2 ? [...L(l), ['Source code (MIT)', REPO] as const] : L(l)] as const)} themeId="theme-btn">Independent. Not affiliated with any university or AI company.</Footer>
 <script>import '../lib/shell.ts';</script></body></html>
