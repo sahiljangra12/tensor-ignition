@@ -1,9 +1,7 @@
 import { toast } from './dom.ts';
-const d = document, m = d.getElementById('menu') as HTMLDialogElement;
-d.getElementById('menu-btn')!.onclick = () => m.showModal(); d.getElementById('menu-close')!.onclick = () => m.close();
-matchMedia('(min-width:1021px)').addEventListener('change', (e) => e.matches && m.close());
+const d = document;
+
 d.getElementById('theme-btn')!.onclick = () => { const t = d.documentElement.dataset.theme === 'light' ? 'dark' : 'light'; d.documentElement.dataset.theme = t; try { localStorage.setItem('ti-theme', t); } catch { /* not kept */ } dispatchEvent(new Event('themechange')); };
-const top = d.querySelector('.top')!; const on = () => top.classList.toggle('on', scrollY > 8); addEventListener('scroll', on, { passive: true }); on();
 d.addEventListener('click', async (e) => { const b = (e.target as Element).closest<HTMLElement>('[data-copy]'); if (!b) return; const t = b.parentElement!.querySelector('pre')!.textContent!; try { await navigator.clipboard.writeText(t); toast('Copied'); } catch { toast('Copying is blocked here. Select the text instead.'); } });
 // On phones the controls of a lab open as a sheet, so that the result stays visible while a slider moves.
 d.querySelectorAll<HTMLElement>('.ws[data-sheet]').forEach((w) => {
